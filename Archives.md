@@ -1,7 +1,3 @@
-Welcome to the Webtop wiki!
-
-# API
-
 **await must be used before any rp_ fuction**
 
 # Archive
