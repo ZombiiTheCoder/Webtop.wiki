@@ -11,7 +11,7 @@
 `await removeEnv("Example")`
 
 ### get a var
-### getEnv(zipfile, dest)
+### getEnv(key)
 `await getEnv("Example")`
 
 ### Clear All the vars
