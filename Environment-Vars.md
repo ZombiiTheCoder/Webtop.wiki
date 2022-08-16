@@ -3,19 +3,19 @@
 # Environment Vars
 
 ### Add a var
-### AddEnv(key, val)
-`await AddEnv("Example", "This is an example")`
+### rp_addENV(key, val)
+`await rp_addENV("Example", "This is an example")`
 
 ### you can remove a var
-### removeEnv(key)
-`await removeEnv("Example")`
+### rp_removeENV(key)
+`await rp_removeENV("Example")`
 
 ### get a var
-### getEnv(key)
-`await getEnv("Example")`
+### rp_getENV(key)
+`await rp_getENV("Example")`
 
 ### Clear All the vars
-### clearEnv()
-`await rp_unzipSource()`
+### rp_clearENV()
+`await rp_clearENV()`
 
 
