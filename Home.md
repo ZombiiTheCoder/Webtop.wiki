@@ -10,6 +10,8 @@ This is where the Documentation is made
 
 ### [Filesystem Functions](./v2Filesystem)
 
+### [LocalStorage Functions](./v2LocalStorage)
+
 
 ## Webtop V1
 
