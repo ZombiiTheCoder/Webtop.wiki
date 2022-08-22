@@ -1,4 +1,4 @@
-**await must be used before any rp_ fuction**
+**await must be used before any function**
 
 # Archive
 
